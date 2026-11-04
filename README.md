@@ -46,7 +46,7 @@ So I build tools that turn attack paths into the fix that matters, for red teams
 | [phishguard](https://github.com/Omar-tamerr/phishguard) | AI/ML phishing detection CLI: email analysis, URL classifier, VirusTotal and AbuseIPDB lookups | Blue teams |
 | [OTSec](https://github.com/Omar-tamerr/OTSec) | Offensive OT/IoT security toolkit for industrial and IoT protocols | Red team labs |
 | [Thoth](https://github.com/Omar-tamerr/Thoth) | AI-powered progressive hints for CTFs, instead of opening writeups | Learners |
-| [Tpeek](https://github.com/Omar-tamerr/Tpeek) | Tactical network peek tool | Pentesters |
+| [Tpeek](https://github.com/Omar-tamerr/Tpeek) | Menu-driven Nmap wrapper for fast port, service and OS scans | Pentesters |
 | [BruteVector](https://github.com/Omar-tamerr/BruteVector) | Multi-protocol brute-force tool with GUI and wordlist generator | Authorized testing, labs |
 
 ## 🎯 Background
