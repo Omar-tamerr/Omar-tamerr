@@ -43,7 +43,7 @@ So I build tools that turn attack paths into the fix that matters, for red teams
 | Tool | What it does | For |
 |---|---|---|
 | [Packet-Whiz](https://github.com/Omar-tamerr/Packet-Whiz) | Network forensics and packet analysis | Analysts, CTF |
-| [phishguard](https://github.com/Omar-tamerr/phishguard) | AI/ML phishing detection CLI: email analysis, URL classifier, VirusTotal and AbuseIPDB lookups | Blue teams |
+| [phishguard](https://github.com/Omar-tamerr/phishguard) | Phishing triage CLI: SPF/DKIM/DMARC, spoofed senders, look-alike domains, disguised links, VirusTotal and AbuseIPDB | Blue teams, SOC |
 | [OTSec](https://github.com/Omar-tamerr/OTSec) | Offensive OT/IoT security toolkit for industrial and IoT protocols | Red team labs |
 | [Thoth](https://github.com/Omar-tamerr/Thoth) | AI-powered progressive hints for CTFs, instead of opening writeups | Learners |
 | [Tpeek](https://github.com/Omar-tamerr/Tpeek) | Menu-driven Nmap wrapper for fast port, service and OS scans | Pentesters |
