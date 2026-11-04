@@ -4,7 +4,7 @@
 
 **Penetration Tester · Founder @ PenRace · Egypt**
 
-OSCP+ · LPT Master · CPENT · CEH Master<br>
+OSCP+ · LPT Master · CPENT · CEH Master · eJPT · PCEP<br>
 CPENT Scheme Committee Member & Exam Item Writer, EC-Council
 
 [![Website](https://img.shields.io/badge/Website-omar--tamerr.github.io-C09A3C?style=flat-square)](https://omar-tamerr.github.io/)
