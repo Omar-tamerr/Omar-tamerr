@@ -4,7 +4,7 @@
 
 **Penetration Tester · Founder @ PenRace · Egypt**
 
-OSCP+ · LPT Master · CPENT · CEH Master · eJPT · PCEP<br>
+OSCP+ · C|OASP · LPT Master · CPENT · CEH Master · eJPT · PCEP<br>
 CPENT Scheme Committee Member & Exam Item Writer, EC-Council
 
 [![Website](https://img.shields.io/badge/Website-omar--tamerr.github.io-C09A3C?style=flat-square)](https://omar-tamerr.github.io/)
@@ -52,12 +52,14 @@ So I build tools that turn attack paths into the fix that matters, for red teams
 ## 🎯 Background
 
 - **1,000+ machines and rooms** solved on Hack The Box, TryHackMe and OffSec
-- Penetration testing across Active Directory, web, network and OT/IoT
+- Penetration testing across Active Directory, web, network, OT/IoT and AI/LLM applications
+- **C|OASP** certified (Offensive AI Security): prompt injection, RAG poisoning, adversarial ML and agentic AI attacks
 - Writing about attacks and the fixes behind them on [Medium](https://medium.com/@OmarTamer0)
 
 ## 🔭 Now
 
 - Building **HorusEye** and going deeper into **web application security**
+- Bringing **AI attack paths** into real-world pentests
 - Next milestone: **my first CVE**, with my name on it
 
 ## 📫 Get in touch
