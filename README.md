@@ -42,6 +42,7 @@ So I build tools that turn attack paths into the fix that matters, for red teams
 
 | Tool | What it does | For |
 |---|---|---|
+| [Ammit](https://github.com/Omar-tamerr/ammit) | Replays captured traffic across user sessions to prove broken access control (IDOR, BOLA, BFLA) | Web and API pentesters |
 | [Packet-Whiz](https://github.com/Omar-tamerr/Packet-Whiz) | Network forensics and packet analysis | Analysts, CTF |
 | [phishguard](https://github.com/Omar-tamerr/phishguard) | Phishing triage CLI: SPF/DKIM/DMARC, spoofed senders, look-alike domains, disguised links, VirusTotal and AbuseIPDB | Blue teams, SOC |
 | [OTSec](https://github.com/Omar-tamerr/OTSec) | Offensive OT/IoT security toolkit for industrial and IoT protocols | Red team labs |
